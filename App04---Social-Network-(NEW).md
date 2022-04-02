@@ -48,7 +48,7 @@ Display all post with their comments and likes.
 
 Display all posts of a particular user.
 
-![](https://github.com/MaartenV94/CO453---NEWConsoleApps/blob/master/ConsoleAppProject/Images/App04%20-%20displaying%20all%20posts.png)
+![](https://github.com/MaartenV94/CO453---NEWConsoleApps/blob/master/ConsoleAppProject/Images/App04%20-%20Displaying%20a%20users%20posts.png)
 
 Removing a post.
 
