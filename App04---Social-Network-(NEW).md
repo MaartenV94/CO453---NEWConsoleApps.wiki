@@ -33,10 +33,10 @@ The user can:-
 ![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
 ## Testing (18 marks)
 *Just add a screen shot of the 9 features listed*
+
 ![Adding a message.](https://github.com/MaartenV94/CO453---NEWConsoleApps/blob/master/ConsoleAppProject/Images/App04%20-%20Adding%20a%20message%20post.png)
 
-![Adding a photo post.]
-(https://github.com/MaartenV94/CO453---NEWConsoleApps/blob/master/ConsoleAppProject/Images/App04%20-%20Adding%20a%20photo%20post.png)
+![Adding a photo post.](https://github.com/MaartenV94/CO453---NEWConsoleApps/blob/master/ConsoleAppProject/Images/App04%20-%20Adding%20a%20photo%20post.png)
 
 ![Display all post with their comments and likes.](https://github.com/MaartenV94/CO453---NEWConsoleApps/blob/master/ConsoleAppProject/Images/App04%20-%20displaying%20all%20posts.png)
 
