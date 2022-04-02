@@ -71,8 +71,8 @@ Unliking a post.
 *NONE*
 ## Evaluation (10 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Improvement: Create a web version of the app.
+2. Improvement: Display the comments inside the console. 
+3. Improvement: Show comments, messages and photo posts immediately after posting them.
+4. limitation: User is limited to the console view, not the most efficient way of viewing message and photo posts.
+5. Extension: Add the ability to upload videos.
